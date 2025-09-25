@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Campus Connect</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Campus Connect</h1>
+      <nav>
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="clubs.html" class="nav-link">Clubs</a>
+        <a href="organizations.html" class="nav-link">Organizations</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="admin.html" class="nav-link">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Welcome to Campus Connect</h2>
+    <p>A platform for students to explore and engage with campus clubs and organizations.</p>
+
+    <section style="margin-top:20px">
+      <h3>Club Statistics</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px">
+        <div class="card stat">
+          <h2 id="stat-clubs">0</h2>
+          <p>Clubs</p>
+        </div>
+        <div class="card stat">
+          <h2 id="stat-orgs">0</h2>
+          <p>Organizations</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:32px">
+      <h3>Featured Clubs</h3>
+      <div id="clubs-list">
+        <p class="muted">Clubs will load here…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="muted small">&copy; 2025 Campus Connect</p>
+    </div>
+  </footer>
+
+  <div id="modal" aria-hidden="true">
+    <div id="modal-content">
+      <button id="modal-close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin — Campus Connect</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1>Admin Dashboard</h1>
+    <nav>
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="clubs.html" class="nav-link">Clubs</a>
+      <a href="organizations.html" class="nav-link">Organizations</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="admin.html" class="nav-link active">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h2>Manage Clubs & Organizations</h2>
+  <p class="muted">Password: <code>admin123</code> (demo only)</p>
+
+  <div id="admin-login">
+    <input type="password" id="admin-pass" placeholder="Enter password">
+    <button class="btn" id="admin-login-btn">Login</button>
+  </div>
+
+  <div id="admin-panel" style="display:none; margin-top:20px">
+    <div>
+      <button class="btn small" data-tab="clubs">Clubs</button>
+      <button class="btn small" data-tab="organizations">Organizations</button>
+    </div>
+    <div id="admin-content"></div>
+
+    <h3>Data Preview</h3>
+    <pre id="json-preview" style="background:#f1f5f9;padding:10px;border-radius:8px;max-height:200px;overflow:auto"></pre>
+
+    <div style="margin-top:12px">
+      <button class="btn small" id="save-data">Save</button>
+      <button class="btn small" id="export-data">Export JSON</button>
+      <button class="btn small" id="import-data">Import JSON</button>
+      <button class="btn small danger" id="clear-data">Clear Data</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p class="muted small">&copy; 2025 Campus Connect</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

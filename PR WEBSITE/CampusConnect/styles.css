@@ -1,0 +1,88 @@
+/* styles.css — base styles + calendar + admin inline editor + tabs */
+
+:root {
+  --bg: #f8fafc;
+  --fg: #0f172a;
+  --muted: #64748b;
+  --accent-1: #2563eb;
+  --card-bg: #fff;
+  --shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+body {
+  margin:0; font-family: system-ui, sans-serif;
+  background: var(--bg); color: var(--fg);
+}
+header, footer {
+  background:#1e293b; color:#fff; padding:12px 0;
+}
+header h1, footer p { margin:0; font-size:18px; }
+.container { width:90%; max-width:960px; margin:0 auto; }
+
+h1,h2,h3,h4 { margin-top:0.6em; margin-bottom:0.4em; }
+p { margin:0.4em 0; }
+
+.muted { color: var(--muted); }
+.small { font-size:0.9em; }
+
+/* nav */
+nav a { color:#fff; margin-right:12px; text-decoration:none; }
+nav a.active { text-decoration:underline; }
+
+/* cards */
+.card { background:var(--card-bg); border-radius:12px; box-shadow:var(--shadow); padding:16px; margin:12px 0; }
+.card-actions { margin-top:8px; }
+.btn {
+  background:var(--accent-1); border:none; border-radius:8px;
+  color:#fff; padding:6px 12px; cursor:pointer; font-size:14px;
+}
+.btn:hover { opacity:0.9; }
+.btn.small { font-size:12px; padding:4px 8px; }
+.btn.mini { font-size:11px; padding:3px 6px; }
+.btn.danger { background:#dc2626; }
+
+/* modal */
+#modal { position:fixed; top:0; left:0; right:0; bottom:0;
+  background:rgba(0,0,0,0.6); display:none; align-items:center; justify-content:center; z-index:999;
+}
+#modal.show { display:flex; }
+#modal-content { background:#fff; padding:20px; border-radius:12px; width:90%; max-width:650px; max-height:90vh; overflow:auto; position:relative; }
+#modal-close { position:absolute; top:20px; right:20px; background:#ef4444; border:none; color:#fff; border-radius:50%; width:32px; height:32px; cursor:pointer; }
+
+/* tabs */
+.tabs {
+  display:flex;
+  gap:8px;
+  margin-bottom:12px;
+}
+.tab-btn {
+  background:#e2e8f0;
+  color:#0f172a;
+  border:none;
+  border-radius:6px;
+  padding:6px 10px;
+  cursor:pointer;
+  font-size:13px;
+}
+.tab-btn.active {
+  background:var(--accent-1);
+  color:#fff;
+}
+
+/* calendar */
+.cal-cell { transition:transform 0.15s; }
+.cal-cell:hover { transform:scale(1.05); }
+
+/* admin inline editor */
+.admin-entry {
+  background:#fff; border-radius:12px; box-shadow:var(--shadow);
+  margin:12px 0; padding:12px;
+}
+.admin-entry details summary { cursor:pointer; font-weight:600; margin-bottom:8px; }
+.admin-entry input, .admin-entry textarea {
+  width:100%; margin:4px 0; padding:6px; border:1px solid #ccc; border-radius:6px;
+}
+.admin-entry .officers input, .admin-entry .events input {
+  width:auto; margin-right:6px;
+}
+.admin-entry button { margin-top:4px; }

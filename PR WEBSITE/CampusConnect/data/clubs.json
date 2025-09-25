@@ -1,0 +1,32 @@
+{
+  "clubs": [
+    {
+      "id": "robotics-club",
+      "name": "Robotics Club",
+      "description": "A community for tech-savvy students who love building and programming robots.",
+      "image": "assets/robotics-logo.png",
+      "officers": [
+        { "role": "President", "name": "Juan Dela Cruz", "photo": "assets/officers/juan.png" },
+        { "role": "Vice President", "name": "Maria Santos", "photo": "assets/officers/maria.png" }
+      ],
+      "events": [
+        { "date": "2025-10-05", "title": "Club Orientation", "description": "Introduction for new members" },
+        { "date": "2025-10-12", "title": "Robotics Workshop", "description": "Hands-on robotics training with kits" }
+      ]
+    }
+  ],
+  "organizations": [
+    {
+      "id": "bkd",
+      "name": "Barkada Kontra Droga (BKD)",
+      "description": "An organization promoting awareness against illegal drugs.",
+      "image": "assets/bkd-logo.png",
+      "officers": [
+        { "role": "President", "name": "Ana Cruz" }
+      ],
+      "events": [
+        { "date": "2025-10-15", "title": "Anti-Drug Awareness Seminar", "description": "Seminar with guest speakers on drug prevention" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clubs — Campus Connect</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1>Clubs</h1>
+    <nav>
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="clubs.html" class="nav-link active">Clubs</a>
+      <a href="organizations.html" class="nav-link">Organizations</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="admin.html" class="nav-link">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h2>Explore Clubs</h2>
+  <div id="clubs-list"></div>
+</main>
+
+<footer>
+  <div class="container">
+    <p class="muted small">&copy; 2025 Campus Connect</p>
+  </div>
+</footer>
+
+<div id="modal" aria-hidden="true">
+  <div id="modal-content">
+    <button id="modal-close">&times;</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
